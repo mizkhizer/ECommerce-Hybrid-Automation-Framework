@@ -1,0 +1,31 @@
+
+
+<suite name="Hybrid Automation Suite">
+
+	<listeners>
+
+        <listener class-name= "listeners.TestListener"/>
+
+    </listeners>
+    
+    
+    
+
+    <test name="API Tests">
+
+        <classes>
+            
+            <class name="apiTests.AuthAPITest"/>
+            
+            <class name="apiTests.ProductAPITest"/>
+            
+            <class name="apiTests.CartAPITest"/>
+            
+            <class name="apiTests.ProductSearchAPITest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
+
